@@ -1,0 +1,11 @@
+data/
+node_modules/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-*
+WashTime.zip
+*.log
+.test-output/
+
